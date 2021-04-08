@@ -12,3 +12,7 @@ La actividad ha sido realizada por **Baltasar Boix Rita** y **Yago Ezcurra Gonz�
 * **monumentos_espana.ipynb:** inicia el proceso de web scraping y genera la base de datos con los monumentos.
 * **Mapa_monumentos.ipynb:** aplicación que se alimenta de la base de datos de monumentos para generar mapas turísticos.
 
+## Dataset
+A coninuación, se presenta el DOI del dataset.
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.4672497.svg)](https://doi.org/10.5281/zenodo.4672497)
+
