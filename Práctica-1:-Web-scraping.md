@@ -14,5 +14,6 @@ La actividad ha sido realizada por **Baltasar Boix Rita** y **Yago Ezcurra Gonz√
 
 ## Dataset
 A coninuaci√≥n, se presenta el DOI del dataset.
+
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.4672497.svg)](https://doi.org/10.5281/zenodo.4672497)
 
